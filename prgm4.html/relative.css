@@ -1,0 +1,27 @@
+body{
+    background-color: antiquewhite;
+    
+}
+.box{
+   background-color: red;
+   display: inline-block;
+   width:100px ;
+   height: 100px;
+   left: 20px;
+
+}
+.box2{
+    background-color: white;
+    position: relative;
+    width:100px ;
+    height: 100px;
+    top: 15px;
+}
+.box3{
+    background-color: blue;
+    position: relative;
+    top: 10px;
+    left: 40px;
+    width:100px ;
+    height: 100px;
+}
